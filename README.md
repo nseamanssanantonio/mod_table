@@ -124,25 +124,3 @@ npm test
 # Start a local development server
 npm start
 ```
-
-The build produces `dist/Mod_Table.html` locally. The repository's `mod_table.main.html` is the file currently used for GitHub Pages; update that published file from the tested build when releasing a new version.
-
-**Please edit the files in `_DSP/` and `_INTERFACE/`, not the generated application.** The source manifest controls how everything is assembled.
-
-## How I want the code organized
-
-I'm trying to keep this project readable for humans:
-
-- One file or module should have a clear purpose.
-- Keep related processes together, but split unrelated behavior into separate files.
-- Use descriptive variable and method names.
-- Document classes and larger modules with multi-line comments.
-- Give smaller methods a short explanation of what they do.
-- Prefer small, focused functions over giant methods.
-- Keep the interface separate from the processing engine.
-
-## Status
-
-**Work in progress.** The editor is usable, but I'm still improving the interface, waveform processing, rendering quality, and compatibility with different wavetable synths. Experimental modes may change as I refine them.
-
-The goal is simple: make normal wavetables quickly, but have enough control to build some really unusual ones too.
